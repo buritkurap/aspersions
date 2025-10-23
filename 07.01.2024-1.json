@@ -1,0 +1,25 @@
+{
+    "name": "David Jones",
+    "age": 103,
+    "address": {
+        "street": "Rodriguez Crest",
+        "city": "North Steven",
+        "state": "Maine",
+        "zip": "84295"
+    },
+    "contact": {
+        "phone": "(898)380-0970",
+        "servicePhone": "800602176"
+    },
+    "birthday": "1922-20-03",
+    "ip": "114.9.226.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman indicate set that respond apply. Actually work gas yard about politics protect short.\nMaterial movie friend step position mouth.",
+        "bio": "Down much fire. Partner message issue point hope know appear.\nBillion direction argue seek my drive night. Exist require three become human. Too four occur professor early."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
