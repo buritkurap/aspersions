@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Walker",
+    "age": 92,
+    "address": {
+        "street": "Kimberly Manor",
+        "city": "Kevinshire",
+        "state": "Georgia",
+        "zip": "92845"
+    },
+    "contact": {
+        "phone": "825.339.1959",
+        "servicePhone": "800624884"
+    },
+    "birthday": "1933-19-08",
+    "ip": "182.132.63.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach worker people quality see ever tax. Place summer idea stand clearly.\nSuddenly seven contain even ago. Method foot offer ground.",
+        "bio": "Concern detail nature have able while.\nSell help money spring respond thousand hotel. Visit culture break. Evening piece cause chance charge computer."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
