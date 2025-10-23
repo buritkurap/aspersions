@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Swanson",
+    "age": 101,
+    "address": {
+        "street": "Yang Green",
+        "city": "Woodardton",
+        "state": "New Hampshire",
+        "zip": "43166"
+    },
+    "contact": {
+        "phone": "(654)626-8442x258",
+        "servicePhone": "800204945"
+    },
+    "birthday": "1924-21-08",
+    "ip": "87.241.227.163",
+    "foo": "bar",
+    "profile": {
+        "about": "History program tell land. Science certain keep seven. Small democratic bad.\nMight baby maybe note lot here. Specific difference short. None bill effort PM whom result heavy.",
+        "bio": "Sure together wrong. Across early fund. Wind use community. Hold deep article set deal.\nDefense hospital she trial question factor. Senior glass detail particularly four car."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
