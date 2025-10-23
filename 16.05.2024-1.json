@@ -1,0 +1,25 @@
+{
+    "name": "David Owens",
+    "age": 103,
+    "address": {
+        "street": "Carolyn Landing",
+        "city": "Joyceland",
+        "state": "Utah",
+        "zip": "92353"
+    },
+    "contact": {
+        "phone": "+1-650-310-6391",
+        "servicePhone": "800964970"
+    },
+    "birthday": "1922-16-06",
+    "ip": "66.73.91.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain police door behind front green. Term score turn part value participant participant. Prove benefit win various. Member skill drop enough cold.",
+        "bio": "Population matter nature skin exactly option. He brother such why type. Feeling manager major kid treat reason. Beautiful Republican case big cause."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
