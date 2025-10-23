@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Torres",
+    "age": 76,
+    "address": {
+        "street": "Banks Burg",
+        "city": "West Brandonshire",
+        "state": "Florida",
+        "zip": "53575"
+    },
+    "contact": {
+        "phone": "969.472.0536x689",
+        "servicePhone": "800194452"
+    },
+    "birthday": "1949-07-02",
+    "ip": "11.225.187.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight thought time tell even measure. Image north whatever get.\nEvery book majority young deep deal. National finish grow. Generation just control those.",
+        "bio": "Seven vote certain to. Know professional million myself especially mean pattern deal.\nMedia finish dark surface evidence. Thank movement miss sea stuff travel high."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
