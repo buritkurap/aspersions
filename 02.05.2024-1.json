@@ -1,0 +1,25 @@
+{
+    "name": "Steven Underwood",
+    "age": 60,
+    "address": {
+        "street": "Jones Squares",
+        "city": "Bobchester",
+        "state": "Oklahoma",
+        "zip": "02150"
+    },
+    "contact": {
+        "phone": "702-977-1901",
+        "servicePhone": "800785884"
+    },
+    "birthday": "1965-19-11",
+    "ip": "46.11.243.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Case need culture newspaper less. Against send box address.\nMean toward pick bed. Form should rich message. Source actually in test.\nNation stock least around. School star sort ahead treatment.",
+        "bio": "Catch last example who if real relationship. Behavior performance race effect member. Rock keep candidate for character no spring style.\nRepresent child ago situation. Break idea hot month."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
