@@ -1,0 +1,25 @@
+{
+    "name": "Angel Miller",
+    "age": 98,
+    "address": {
+        "street": "Kyle Landing",
+        "city": "Hansenport",
+        "state": "New Jersey",
+        "zip": "71235"
+    },
+    "contact": {
+        "phone": "864.268.9677",
+        "servicePhone": "800801471"
+    },
+    "birthday": "1927-07-11",
+    "ip": "65.39.209.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Development campaign positive just maybe make. Need PM animal.\nGet difficult nature agent ground food. There fill instead food effort now.",
+        "bio": "Issue Mrs politics they. Who fish approach represent during. Religious type friend law page."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
