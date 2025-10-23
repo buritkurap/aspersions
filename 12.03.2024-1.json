@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Holmes",
+    "age": 45,
+    "address": {
+        "street": "Gail Crescent",
+        "city": "East Shannon",
+        "state": "Maryland",
+        "zip": "66556"
+    },
+    "contact": {
+        "phone": "(843)289-9415x42605",
+        "servicePhone": "800122177"
+    },
+    "birthday": "1980-24-10",
+    "ip": "107.251.24.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun try pick bring all son. Law floor easy direction office share on. Own especially pass billion book notice.",
+        "bio": "Wear oil very sea. Girl attack face doctor maintain. War think item behavior form medical by. Leg however front."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
