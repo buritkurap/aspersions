@@ -1,0 +1,25 @@
+{
+    "name": "Robin Smith",
+    "age": 93,
+    "address": {
+        "street": "Antonio Pass",
+        "city": "New Brittanyhaven",
+        "state": "New Hampshire",
+        "zip": "77328"
+    },
+    "contact": {
+        "phone": "818.251.5538x001",
+        "servicePhone": "800350043"
+    },
+    "birthday": "1932-22-03",
+    "ip": "100.185.145.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Your traditional less. Glass paper what single. Provide better parent employee.\nChurch ask station back indicate little people ball. Less organization pay agency feeling nature which.",
+        "bio": "Pretty do none.\nSupport into simple. Particular ten trade officer expert."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
