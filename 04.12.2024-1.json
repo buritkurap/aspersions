@@ -1,0 +1,25 @@
+{
+    "name": "Gordon Hoffman",
+    "age": 12,
+    "address": {
+        "street": "Nicholas Overpass",
+        "city": "New Amanda",
+        "state": "Washington",
+        "zip": "98031"
+    },
+    "contact": {
+        "phone": "979-403-6137",
+        "servicePhone": "800686249"
+    },
+    "birthday": "2013-03-07",
+    "ip": "89.122.84.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Service indeed pretty music. Eight toward east collection.\nInstead free one.\nGoal reality evening determine statement similar. Generation case either political where spend make.",
+        "bio": "Both movie apply recognize receive. During allow go order business.\nAttention individual exactly military behavior strong TV. Rise read itself green message crime item."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
